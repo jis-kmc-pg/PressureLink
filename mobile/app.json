@@ -1,0 +1,28 @@
+{
+  "name": "PressureLink",
+  "displayName": "PressureLink",
+  "version": "1.0.0",
+  "description": "정압기 이벤트 관리 시스템",
+  "bundleId": "com.oceanenergy.pressurelink",
+  "platforms": ["android", "ios"],
+  "android": {
+    "package": "com.oceanenergy.pressurelink",
+    "versionCode": 1,
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.VIBRATE",
+      "android.permission.RECEIVE_BOOT_COMPLETED"
+    ]
+  },
+  "ios": {
+    "bundleIdentifier": "com.oceanenergy.pressurelink",
+    "buildNumber": "1",
+    "infoPlist": {
+      "NSLocationWhenInUseUsageDescription": "정압기 위치 확인을 위해 GPS 권한이 필요합니다.",
+      "NSLocationAlwaysUsageDescription": "백그라운드에서 정압기 이벤트를 수신하기 위해 위치 권한이 필요합니다.",
+      "UIBackgroundModes": ["remote-notification", "location"]
+    }
+  }
+}
